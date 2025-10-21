@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Foto Teatral</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    <div id="escenario">
+        
+    <img id="cortina-izquierda" class="cortina" src="lado-izquierdo.jpg" alt="Cortina izquierda">
+    <img id="cortina-derecha" class="cortina" src="lado-derecho.jpg" alt="Cortina derecha">
+
+        <div id="contenedor-imagen">
+            <div id="card">
+                
+                <div id="frente" class="cara">
+                    <div class="imagen-wrapper">
+                        <img id="mi-foto" src="Boleto.png" alt="Mi foto">
+                        <button id="btn-voltear" class="btn-esquina">↩</button>
+                    </div>
+                </div>
+                
+                <div id="reverso" class="cara">
+                    <div class="mensaje-box">
+                        <p id="mensaje-oculto">Chitaaa, primero que todo yo no sirvo para hacer cartas jajaja, entonces toco ser original.
+                            Primero que todo ya va acabando una etapa muy importante en su vida, y viene la U, que es un cambio grande, bueno chita solo decirle 
+                            que estoy aqui para lo que necesite, y para seguir hablando de chismes jajajaj, vamos a ponerle el otro año para ser los proximos universitarios de la familia, 
+                            se le quiere mucho chita <3
+                            (Yo se que la fecha esta mal, pero hagamos como que no jajaja)
+                        </p>
+                        <button id="btn-retroceder" class="btn-esquina-reverso">↩</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- canvas-confetti (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script> 
+</body>
+</html> 
